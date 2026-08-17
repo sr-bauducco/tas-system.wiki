@@ -9,7 +9,7 @@ Before installing the toolkit, review the target distributed architecture we are
 
 <img width="6368" height="2520" alt="image" src="https://github.com/user-attachments/assets/8978cd87-e600-48df-b875-3f7e69be78d8" />
 
-## Step 1: Core OS Dependencies
+### Step 1: Core OS Dependencies
 
 Open your terminal. We will start by updating the package index and installing the core network and build utilities required to handle distributed tracing and JSON payload inspections.
 
